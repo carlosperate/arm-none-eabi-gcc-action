@@ -4,9 +4,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## v1.15.0 - Unreleased
+## v1.15.0 - (2026-12-16)
 ### Added
 - New `16.2.Rel1` arm-none-eabi-gcc release.
+### Fixed
+- Updated deprecated macos-14 CI runner image.
+### Changed
+- Better CI error message when a GCC download fails.
+### Security
+- Security update for third party dependencies (#113, #115, #116, #117)
 
 ## v1.14.1 - (2026-10-20)
 ### Fixed

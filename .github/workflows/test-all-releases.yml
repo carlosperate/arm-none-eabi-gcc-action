@@ -59,7 +59,7 @@ jobs:
           - '4.7-2013-q2'
           - '4.7-2013-q1'
         exclude:
-          # macOS 13 is x86_64 and only has releases until 14.2.Rel1
+          # macOS x86_64 only has releases until 14.2.Rel1
           - os: macos-15-intel
             release: 'latest'
           - os: macos-15-intel
