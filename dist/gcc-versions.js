@@ -1,4 +1,30 @@
 export const gccVersions = {
+    '16.2.Rel1': {
+        win32: {
+            url: 'https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/16.2.rel1/arm-gnu-toolchain-16.2.rel1-mingw-w64-x86_64-arm-none-eabi.zip',
+            mirrorUrls: [],
+            md5: 'a538bcd1ca37c9b17438a3d49ac58672',
+            sha256: '0e6e7ee43b38a3a108c4afd37b0418d28688e5b85a79b6b0bde60154717087a1',
+        },
+        mac_arm64: {
+            url: 'https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/16.2.rel1/arm-gnu-toolchain-16.2.rel1-darwin-arm64-arm-none-eabi.tar.xz',
+            mirrorUrls: [],
+            md5: '3669497334152c30fb23ed659eccc731',
+            sha256: '1660cffd8c92f8d57b3f04149c80604a3b5825c7cefa998f2f346a4d599ed29a',
+        },
+        linux_x86_64: {
+            url: 'https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/16.2.rel1/arm-gnu-toolchain-16.2.rel1-x86_64-arm-none-eabi.tar.xz',
+            mirrorUrls: [],
+            md5: '12d4e478edf48787c9b03f97d340278b',
+            sha256: '1d5335acd8f4174f7bade99840a136b6996e5c6156147d41356939dc4d13c2d2',
+        },
+        linux_aarch64: {
+            url: 'https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/16.2.rel1/arm-gnu-toolchain-16.2.rel1-aarch64-arm-none-eabi.tar.xz',
+            mirrorUrls: [],
+            md5: '56cf7a07d77a374a7c5db5f7a9830e2b',
+            sha256: 'c31a799867bd47b532e24d3d330ca12f61799343e1140a0ab522f03847cc30e2',
+        },
+    },
     '15.3.Rel2': {
         win32: {
             url: 'https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/15.3.rel2/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi.zip',
